@@ -7,7 +7,7 @@
 ---
 
 ## 🎯 Objective
-To analyze customer demographic and behavioral data and develop a machine learning model that accurately predicts customer subscription outcomes.
+- To analyze customer demographic and behavioral data and develop a machine learning model that accurately predicts customer subscription outcomes.
 
 ---
 
